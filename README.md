@@ -6,9 +6,13 @@ Projeto acadêmico desenvolvido em Python e Flet para o curso Técnico em Desenv
 
 ## Equipe
 
-- Kevin
-- Lucas
-- Pablo
+Alunos do terceiro semestre do curso:
+
+- **Kevin:** visão de produto, modelo de negócio, UX e gestão do projeto (concepção inicial, regras de negócio, prototipagem e Business Model Canvas).
+- **Lucas:** arquitetura do sistema, banco de dados SQLite, testes e demonstração técnica.
+- **Pablo:** identidade visual, validação funcional e operação da demonstração.
+
+A documentação completa do projeto, organizada pelo checklist de apresentação, está em [`DOCUMENTACAO.md`](DOCUMENTACAO.md) (versão Word em `DOCUMENTACAO.docx`), e o passo a passo da apresentação em [`ROTEIRO_DEMO.md`](ROTEIRO_DEMO.md).
 
 ## Funcionalidades disponíveis
 
@@ -75,7 +79,7 @@ Para testar o racha e o pagamento, crie uma segunda conta de jogador pela tela *
 
 ## Instalação e execução
 
-Requisitos: Python 3.10 ou superior e `pip`.
+Requisitos: Python 3.10 ou superior e `pip`. O app precisa do Flet 1.1 ou superior; com uma versão mais antiga aparece o erro `Container.__init__() got an unexpected keyword argument 'max_width'`. Nesse caso, rode `python -m pip install -U -r requirements.txt`.
 
 Na pasta do projeto, crie e ative um ambiente virtual:
 
@@ -157,7 +161,8 @@ Os testes usam um banco temporário via `tmp_path`; não precisam tocar no banco
 ├── requirements.txt         # dependências do app (flet, tzdata)
 ├── requirements-dev.txt     # dependências de desenvolvimento (pytest)
 ├── README.md
-└── ROTEIRO_DEMO.md          # apresentação guiada de cinco minutos
+├── DOCUMENTACAO.md          # documentação pelo checklist de apresentação (versão Word: DOCUMENTACAO.docx)
+└── ROTEIRO_DEMO.md          # roteiro da apresentação (cerca de 8 minutos)
 ```
 
 ## Decisões de projeto

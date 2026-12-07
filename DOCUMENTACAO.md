@@ -1,38 +1,39 @@
 # Documentação do Projeto — Quadra Search
 
-Documento organizado conforme o checklist de apresentação do projeto. Os trechos marcados com **[A PREENCHER]** dependem de informações do grupo que não estão no código e devem ser completados antes da entrega.
+Documento organizado conforme o checklist de apresentação do projeto.
 
 ## 1. Business Model Canvas
 
-Os blocos marcados como “com base no sistema” descrevem o que o protótipo já faz. Os demais dependem das decisões de negócio do grupo.
+Conteúdo do Business Model Canvas do grupo (arquivo `Business_Model_Canvas_Quadra_Search.pdf`). Os trechos marcados como “com base no sistema” descrevem o que o protótipo já faz.
 
 | Bloco | Conteúdo |
 | --- | --- |
-| Segmentos de clientes | Com base no sistema: jogadores que procuram quadras esportivas em Lages/SC e gestores (donos ou responsáveis) que administram quadras. |
-| Proposta de valor | Com base no sistema: para o jogador, encontrar, comparar e reservar quadras em um só lugar, dividir o valor com os amigos e avaliar as quadras; para o gestor, divulgar as quadras, controlar a agenda, aprovar reservas e acompanhar ocupação e recebimentos, com cupons para preencher horários ociosos. |
-| Canais | Com base no sistema: o próprio aplicativo e o compartilhamento de convites e cupons pelo WhatsApp. **[A PREENCHER]** canais de divulgação (redes sociais, indicação, contato direto com as quadras etc.). |
-| Relacionamento com clientes | Com base no sistema: notificações dentro do app e avaliações por estrelas. **[A PREENCHER]** outras formas de atendimento previstas. |
-| Fontes de receita | **[A PREENCHER]** (por exemplo: comissão por reserva, mensalidade do gestor, anúncios — escolher o modelo do grupo). |
-| Recursos principais | **[A PREENCHER]** |
-| Atividades principais | **[A PREENCHER]** |
-| Parcerias principais | **[A PREENCHER]** |
-| Estrutura de custos | **[A PREENCHER]** |
+| Segmentos de clientes | Com base no sistema: jogadores que procuram quadras esportivas em Lages/SC e gestores (donos ou responsáveis) que administram quadras. Detalhando: jogadores amadores de 15 a 40 anos de futebol, society, vôlei de areia e outros esportes; gestores e donos de quadras que ainda agendam por telefone ou rede social. É um mercado de dois lados, que começa só em Lages para ganhar densidade. |
+| Proposta de valor | Com base no sistema: para o jogador, encontrar, comparar e reservar quadras em um só lugar, dividir o valor com os amigos e avaliar as quadras; para o gestor, divulgar as quadras, controlar a agenda, aprovar reservas e acompanhar ocupação e recebimentos, com cupons para preencher horários ociosos. Na prática, acaba com a reserva por telefone e rede social, sem padrão. |
+| Canais | Com base no sistema: o próprio aplicativo e o compartilhamento de convites e cupons pelo WhatsApp. Divulgação: WhatsApp e Instagram, cartaz com QR code nas quadras parceiras e boca a boca nos grupos de jogo. |
+| Relacionamento com clientes | Com base no sistema: notificações de reserva dentro do app, avaliações por estrelas e favoritos. Também: autoatendimento pelo app, contato direto por WhatsApp e suporte ao gestor no cadastro das quadras. |
+| Fontes de receita | Comissão por reserva paga pelo app (futuro, com Pix integrado); destaque pago na busca para as quadras; plano premium do gestor (painel avançado e relatórios); mensalidade para quadras com muitas reservas recorrentes. |
+| Recursos principais | App em Python/Flet com banco SQLite; equipe: Kevin, Lucas e Pablo; base de quadras, reservas e avaliações; marca e identidade visual. |
+| Atividades principais | Desenvolver e manter o app; atrair e cadastrar quadras parceiras; gerenciar reservas, agendas e notificações; moderar avaliações e dar suporte; divulgação local. |
+| Parcerias principais | Donos e gestores de quadras de Lages; provedor de pagamento Pix (fase futura); Google Maps (localização das quadras); comércios esportivos locais (futuro). |
+| Estrutura de custos | Hospedagem e banco de dados online (fase de publicação); domínio e manutenção do sistema; taxas do provedor de pagamento (futuro); marketing local e materiais de divulgação; horas de desenvolvimento, suporte e manutenção. |
 
 ## 2. Nome do projeto e integrantes
 
 - **Nome do projeto:** Quadra Search
 - **Instituição:** CEDUP Renato Ramos da Silva — curso Técnico em Desenvolvimento de Sistemas
-- **Integrantes:** Kevin, Lucas e Pablo. **[A PREENCHER]** nomes completos, turma e professor(a) orientador(a).
+- **Integrantes:** Kevin, Lucas e Pablo, alunos do terceiro semestre do curso.
+- **Divisão de papéis:** Kevin ficou com a visão de produto, modelo de negócio, UX e gestão do projeto (concepção inicial, regras de negócio, prototipagem e Canvas); Lucas, com a arquitetura do sistema, o banco de dados SQLite, os testes e a demonstração técnica; Pablo, com a identidade visual, a validação funcional e a operação da demonstração.
 
 ## 3. Tema e problema identificado
 
 **Tema:** marketplace de quadras esportivas para Lages/SC, um “iFood de quadras”, onde jogadores encontram espaços, consultam horários e combinam partidas, e gestores divulgam e administram as próprias quadras.
 
-**Problema identificado:** **[A PREENCHER]** descrever a situação real observada pelo grupo (como os jogadores procuram e reservam quadras hoje e quais dificuldades isso traz para jogadores e gestores).
+**Problema identificado:** hoje, em Lages, reservar uma quadra depende de ligar ou mandar mensagem no WhatsApp e esperar alguém responder. Isso gera falta de transparência nos horários livres e nos preços, além de conflitos de agenda e horários ociosos para os donos dos espaços.
 
 ## 4. Justificativa
 
-**[A PREENCHER]** por que o sistema é necessário, de preferência com dados, pesquisa ou conversas com jogadores e donos de quadras.
+O sistema foi desenvolvido para centralizar a busca e a reserva de quadras em um só ambiente, reduzindo atritos operacionais para jogadores e gestores. O jogador encontra a quadra, vê os horários livres e reserva em poucos toques, com avaliações, favoritos e o racha do valor por pessoa; o gestor ganha uma agenda digital, controle das reservas e um painel com faturamento e ocupação, além de mais visibilidade para a quadra. Como é um mercado de dois lados, o projeto começa focado em Lages.
 
 ## 5. Público-alvo
 
@@ -41,7 +42,11 @@ Com base no sistema, o aplicativo atende dois perfis de usuário:
 - **Jogadores:** pessoas que querem encontrar e reservar quadras em Lages/SC, combinar partidas e dividir o valor com outras pessoas.
 - **Gestores:** responsáveis por quadras esportivas que querem divulgar o espaço, organizar a agenda e acompanhar as reservas.
 
-**[A PREENCHER]** detalhes do público (faixa etária, perfil de jogador, tipo de estabelecimento etc.), se o grupo quiser especificar.
+Detalhando o público (conforme o Business Model Canvas):
+
+- Jogadores amadores de 15 a 40 anos que praticam futebol, society, futsal, vôlei de areia e outros esportes em Lages.
+- Gestores e donos de quadras que ainda agendam por telefone ou rede social e precisam organizar suas grades de horários.
+- O lançamento começa só em Lages, para ganhar densidade dos dois lados do mercado.
 
 ## 6. Solução proposta
 
@@ -73,6 +78,8 @@ O Quadra Search é um aplicativo feito em Python com Flet que funciona no comput
 
 O aplicativo usa **tema escuro** com componentes **Material 3** do Flet. As cores estão centralizadas em `ui/tema.py`:
 
+O tema escuro foi escolhido para dar conforto visual, combinado com o laranja como cor de destaque e o ícone de bola de futebol, para transmitir energia esportiva e manter a leitura limpa.
+
 | Uso | Nome no código | Cor |
 | --- | --- | --- |
 | Fundo da tela | `FUNDO` | `#121212` |
@@ -88,20 +95,20 @@ O aplicativo usa **tema escuro** com componentes **Material 3** do Flet. As core
 
 - **Fonte:** não há fonte personalizada; o app usa a fonte padrão do Flet. Tamanhos padronizados: 27 (título da tela), 18 (título de cartão), 14 (texto) e 12 (legenda).
 - **Elementos gráficos:** ícone de bola de futebol (laranja) na tela de entrada, ícones do Material para comodidades e ações, cartões com cantos arredondados (16 px) e áreas de toque de no mínimo 44 px.
-- **[A PREENCHER]** logotipo ou outros materiais visuais do grupo, se existirem.
 
 ## 8. Linguagens, frameworks e ferramentas
 
 | Item | Uso no projeto |
 | --- | --- |
 | Python 3.10 ou superior | Linguagem de todo o sistema |
-| Flet 1.x | Interface (telas, navegação e componentes), no computador e no navegador |
+| Flet 1.1 ou superior (até 1.x) | Interface (telas, navegação e componentes), no computador e no navegador |
 | SQLite (módulo `sqlite3` do Python) | Banco de dados local |
 | `tzdata` | Fuso horário de Lages (America/Sao_Paulo), que o Windows não traz |
 | pytest | Testes automatizados |
 | Git e GitHub | Versionamento e repositório remoto |
-
-**[A PREENCHER]** editor usado (VS Code, PyCharm etc.), ferramentas de design ou de organização, e se o grupo vai citar o uso de assistentes de IA no desenvolvimento.
+| VS Code | Editor de código |
+| Claude Code | Assistente de IA usado no desenvolvimento |
+| Figma | Ferramenta de design |
 
 ## 9. Estrutura do front-end e do back-end
 
@@ -161,14 +168,14 @@ Regras garantidas pelo próprio banco: um horário não pode ter duas reservas a
 
 Atualmente o sistema é executado **localmente (on-premise)**: o aplicativo e o banco SQLite ficam no computador onde ele é iniciado, e as fotos enviadas ficam na pasta `assets/uploads`.
 
-**[A PREENCHER]** se o grupo pretende publicar o sistema (nuvem ou híbrido) e onde.
+O sistema já está preparado, por variável de ambiente, para publicação web, e o grupo prevê migrar o banco e o armazenamento de imagens para a nuvem no futuro. Todo o histórico de desenvolvimento e as branches da equipe estão públicos no GitHub.
 
 ## 13. Versionamento
 
 O projeto usa **Git**, com repositórios no **GitHub**:
 
 - Repositório original: `https://github.com/kevinguapiano/projeto_QuadrasCEDUP`
-- Cópia (fork) com as atualizações mais recentes: `https://github.com/lucasgccordova-eng/projeto_QuadrasCEDUP`
+- Repositório oficial do grupo (fork com as atualizações mais recentes): `https://github.com/lucasgccordova-eng/projeto_QuadrasCEDUP`
 
 Histórico de commits:
 
@@ -187,12 +194,12 @@ Histórico de commits:
 
 O trabalho novo foi feito em branches (`melhorias-fotos-perfil-racha`, `pagamento-avaliacao-dashboard`, `limpeza-e-documentacao` e `gestor-ve-so-proprias-quadras`) e depois incorporado ao `main`.
 
-**[A PREENCHER]** qual repositório é o oficial do grupo e como o Pablo contribuiu, já que não há commits dele no histórico.
+Os commits do histórico são de Kevin e Lucas. O Pablo atuou na validação funcional, na identidade visual e na apresentação.
 
 ## 14. Link de acesso
 
 - Código-fonte: `https://github.com/lucasgccordova-eng/projeto_QuadrasCEDUP`
-- **[A PREENCHER]** link do sistema publicado, se houver. Hoje o app roda apenas localmente.
+- O sistema ainda não foi publicado; hoje o app roda apenas localmente.
 
 ## 15. Testes realizados
 
@@ -209,15 +216,27 @@ O trabalho novo foi feito em branches (`melhorias-fotos-perfil-racha`, `pagament
 | `test_avaliacoes.py`, `test_avaliacao_quadra.py` | Quem pode avaliar, edição da nota e média da quadra |
 | `test_correcoes.py` | Grade até a meia-noite, pedidos que expiram, exclusão de quadra, senha, tipo de conta, ocupação e gestor que vê só as próprias quadras |
 
-**[A PREENCHER]** testes manuais ou com usuários reais feitos pelo grupo.
+**Testes manuais:** além dos testes automatizados, o grupo fez testes manuais nos fluxos de jogador e de gestor. Os casos de teste foram documentados no padrão de QA (ID, objetivo, pré-condições, dados de teste, passos, resultado esperado e obtido, status, prioridade, severidade, ambiente e evidências); o detalhamento completo está no arquivo `Casos_de_Teste_Detalhados_-_Quadra_Search.pdf`.
+
+| ID | Caso de teste | Resultado esperado | Status |
+| --- | --- | --- | --- |
+| CT-002 | Jogador solicita reserva de um horário livre (quadra Arena, segunda 26/05 às 19:00), conferindo o resumo "Selecionado: Seg (26/05) às 19:00" antes de enviar | Pedido gravado no banco com status Pendente e mensagem em verde: "Solicitação enviada! Aguardando confirmação do gestor." | Passou (prioridade alta, severidade alta) |
+| CT-003 | Cadastro de novo usuário (Carlos Eduardo, usuário carlosedu, tipo Jogador) e bloqueio de nome de usuário repetido | Conta gravada na tabela `usuarios`, mensagem em verde "Conta cadastrada com sucesso!" e formulário limpo; nome de usuário repetido é recusado | Passou (prioridade alta, severidade crítica) |
+
+Ambiente dos testes manuais: Python 3.11, Flet, SQLite3 e Windows 11. Evidências: captura de tela da mensagem de sucesso e consulta ao banco confirmando o registro gravado.
+
+Não foram feitos testes com usuários reais.
 
 ## 16. Principais dificuldades
 
-**[A PREENCHER]**
+- Conciliar os horários livres dos integrantes da equipe.
+- Manter uma comunicação assertiva entre os integrantes.
+- Controlar o excesso de brainstorming no início do projeto, quando surgiram muitas ideias paralelas.
 
 ## 17. Aprendizados
 
-**[A PREENCHER]**
+- Uso de metodologias ágeis para priorizar o escopo e superar o excesso de ideias.
+- Benchmarking de UX/UI para construir telas objetivas e centradas no usuário.
 
 ## 18. Limitações e melhorias futuras
 
@@ -238,4 +257,4 @@ O trabalho novo foi feito em branches (`melhorias-fotos-perfil-racha`, `pagament
 - Integração com um meio de pagamento real, com tratamento de falhas e reembolsos.
 - Armazenamento de fotos em nuvem.
 - Horários diferentes por dia da semana e feriados.
-- **[A PREENCHER]** outras melhorias desejadas pelo grupo.
+- Ampliar as regras de agenda e de notificações.

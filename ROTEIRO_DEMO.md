@@ -112,4 +112,10 @@ Para evitar notas falsas. O sistema confere se o jogador tem uma reserva aceita 
 Ainda não. O SQLite local atende ao protótipo em uma máquina. Para uso entre vários dispositivos, o próximo passo é publicar o app com um banco central, armazenamento de fotos em nuvem e gestão de credenciais.
 
 **6. Quais são os próximos passos?**
-Integrar um pagamento real, permitir horários por dia da semana e feriados, publicar o serviço com banco central e levar as notificações para fora do app.
+Integrar um pagamento real, permitir horários por dia da semana e feriados, publicar o serviço com banco central e fotos em nuvem, e ampliar as regras de agenda e de notificações.
+
+**7. Como o projeto se sustenta financeiramente?**
+Pelo Business Model Canvas do grupo: comissão por reserva paga pelo app (quando houver Pix integrado), destaque pago na busca, plano premium do gestor com painel avançado e relatórios, e mensalidade para quadras com muitas reservas recorrentes. Hoje o protótipo não cobra nada.
+
+**8. Por que começar só em Lages?**
+É um mercado de dois lados: o app só é útil para o jogador se houver quadras cadastradas, e vice-versa. Começar numa cidade concentra os dois lados e dá densidade.

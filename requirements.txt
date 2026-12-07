@@ -1,3 +1,4 @@
-flet>=1,<2
+# 1.1 é a primeira versão com max_width nos controles (usado em todas as telas).
+flet>=1.1,<2
 # Base de fusos horários: o Windows não traz America/Sao_Paulo embutido.
 tzdata
